@@ -1,0 +1,734 @@
+[
+ {
+  "id": "zombie_a",
+  "datei": "zombie_a.glb",
+  "hoehe": 1.75,
+  "hueft_hoehe": 0.56,
+  "knochen": [
+   "root",
+   "hips",
+   "spine",
+   "head",
+   "arm_L",
+   "forearm_L",
+   "arm_R",
+   "forearm_R",
+   "leg_L",
+   "shin_L",
+   "leg_R",
+   "shin_R"
+  ],
+  "links_ist_plus_x": true,
+  "blick": "+Z im glTF",
+  "gelenke": {
+   "huefte": 0.56,
+   "knie": 0.28,
+   "hals": 1.211
+  },
+  "knochen_ruhe": {
+   "root": {
+    "kopf": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "ende": [
+     0.0,
+     0.21,
+     -0.0
+    ],
+    "eltern": null
+   },
+   "hips": {
+    "kopf": [
+     0.0043,
+     0.56,
+     -0.0
+    ],
+    "ende": [
+     0.0043,
+     0.735,
+     -0.0
+    ],
+    "eltern": "root"
+   },
+   "spine": {
+    "kopf": [
+     0.0043,
+     0.735,
+     -0.0
+    ],
+    "ende": [
+     0.0043,
+     1.211,
+     -0.0
+    ],
+    "eltern": "hips"
+   },
+   "head": {
+    "kopf": [
+     0.0043,
+     1.211,
+     -0.0
+    ],
+    "ende": [
+     0.0043,
+     1.75,
+     -0.0
+    ],
+    "eltern": "spine"
+   },
+   "arm_L": {
+    "kopf": [
+     0.1945,
+     1.0885,
+     0.0921
+    ],
+    "ende": [
+     0.3236,
+     0.8305,
+     0.0314
+    ],
+    "eltern": "spine"
+   },
+   "forearm_L": {
+    "kopf": [
+     0.3236,
+     0.8305,
+     0.0314
+    ],
+    "ende": [
+     0.4768,
+     0.5029,
+     0.1007
+    ],
+    "eltern": "arm_L"
+   },
+   "arm_R": {
+    "kopf": [
+     -0.1578,
+     1.0885,
+     0.0691
+    ],
+    "ende": [
+     -0.2792,
+     0.8616,
+     0.0263
+    ],
+    "eltern": "spine"
+   },
+   "forearm_R": {
+    "kopf": [
+     -0.2792,
+     0.8616,
+     0.0263
+    ],
+    "ende": [
+     -0.4556,
+     0.4974,
+     0.0951
+    ],
+    "eltern": "arm_R"
+   },
+   "leg_L": {
+    "kopf": [
+     0.2223,
+     0.56,
+     -0.0
+    ],
+    "ende": [
+     0.2223,
+     0.28,
+     -0.0
+    ],
+    "eltern": "hips"
+   },
+   "shin_L": {
+    "kopf": [
+     0.2223,
+     0.28,
+     -0.0
+    ],
+    "ende": [
+     0.2223,
+     0.0,
+     -0.0
+    ],
+    "eltern": "leg_L"
+   },
+   "leg_R": {
+    "kopf": [
+     -0.2137,
+     0.56,
+     -0.0
+    ],
+    "ende": [
+     -0.2137,
+     0.28,
+     -0.0
+    ],
+    "eltern": "hips"
+   },
+   "shin_R": {
+    "kopf": [
+     -0.2137,
+     0.28,
+     -0.0
+    ],
+    "ende": [
+     -0.2137,
+     0.0,
+     -0.0
+    ],
+    "eltern": "leg_R"
+   }
+  },
+  "trefferzonen": [
+   {
+    "knochen": "hips",
+    "zone": "huefte",
+    "a": [
+     0.0043,
+     0.3446,
+     -0.0
+    ],
+    "b": [
+     0.0043,
+     0.731,
+     -0.0
+    ],
+    "radius": 0.183,
+    "schaden_faktor": 1.0
+   },
+   {
+    "knochen": "spine",
+    "zone": "brust",
+    "a": [
+     0.0043,
+     0.7417,
+     -0.0
+    ],
+    "b": [
+     0.0043,
+     1.0718,
+     -0.0
+    ],
+    "radius": 0.1733,
+    "schaden_faktor": 1.0
+   },
+   {
+    "knochen": "head",
+    "zone": "kopf",
+    "a": [
+     0.0043,
+     1.0732,
+     -0.0
+    ],
+    "b": [
+     0.0043,
+     1.7198,
+     -0.0
+    ],
+    "radius": 0.2375,
+    "schaden_faktor": 2.5
+   },
+   {
+    "knochen": "arm_L",
+    "zone": "oberarm_l",
+    "a": [
+     0.182,
+     1.1134,
+     0.0979
+    ],
+    "b": [
+     0.3377,
+     0.8022,
+     0.0247
+    ],
+    "radius": 0.0718,
+    "schaden_faktor": 0.6
+   },
+   {
+    "knochen": "forearm_L",
+    "zone": "unterarm_l",
+    "a": [
+     0.3419,
+     0.7912,
+     0.0397
+    ],
+    "b": [
+     0.4656,
+     0.5267,
+     0.0956
+    ],
+    "radius": 0.0781,
+    "schaden_faktor": 0.5
+   },
+   {
+    "knochen": "arm_R",
+    "zone": "oberarm_r",
+    "a": [
+     -0.1593,
+     1.0856,
+     0.0685
+    ],
+    "b": [
+     -0.2914,
+     0.8387,
+     0.022
+    ],
+    "radius": 0.0669,
+    "schaden_faktor": 0.6
+   },
+   {
+    "knochen": "forearm_R",
+    "zone": "unterarm_r",
+    "a": [
+     -0.3097,
+     0.7987,
+     0.0382
+    ],
+    "b": [
+     -0.4415,
+     0.5266,
+     0.0896
+    ],
+    "radius": 0.0759,
+    "schaden_faktor": 0.5
+   },
+   {
+    "knochen": "leg_L",
+    "zone": "oberschenkel_l",
+    "a": [
+     0.2223,
+     0.6138,
+     -0.0
+    ],
+    "b": [
+     0.2223,
+     0.218,
+     -0.0
+    ],
+    "radius": 0.1057,
+    "schaden_faktor": 0.7
+   },
+   {
+    "knochen": "shin_L",
+    "zone": "unterschenkel_l",
+    "a": [
+     0.2223,
+     0.2305,
+     -0.0
+    ],
+    "b": [
+     0.2223,
+     0.0078,
+     -0.0
+    ],
+    "radius": 0.1331,
+    "schaden_faktor": 0.5
+   },
+   {
+    "knochen": "leg_R",
+    "zone": "oberschenkel_r",
+    "a": [
+     -0.2137,
+     0.5679,
+     -0.0
+    ],
+    "b": [
+     -0.2137,
+     0.212,
+     -0.0
+    ],
+    "radius": 0.1234,
+    "schaden_faktor": 0.7
+   },
+   {
+    "knochen": "shin_R",
+    "zone": "unterschenkel_r",
+    "a": [
+     -0.2137,
+     0.24,
+     -0.0
+    ],
+    "b": [
+     -0.2137,
+     0.0053,
+     -0.0
+    ],
+    "radius": 0.1504,
+    "schaden_faktor": 0.5
+   }
+  ],
+  "dreiecke": 39946,
+  "bytes": 1749800,
+  "hinweis": "Trefferzonen sind Kapseln in der Ruhepose im Raum der Figur (glTF, Meter): a und b sind die Enden der Achse, radius der Radius. Im Spiel an den Knochen haengen: Punkt relativ zum Knochenkopf aus knochen_ruhe."
+ },
+ {
+  "id": "zombie_b",
+  "datei": "zombie_b.glb",
+  "hoehe": 1.85,
+  "hueft_hoehe": 0.814,
+  "knochen": [
+   "root",
+   "hips",
+   "spine",
+   "head",
+   "arm_L",
+   "forearm_L",
+   "arm_R",
+   "forearm_R",
+   "leg_L",
+   "shin_L",
+   "leg_R",
+   "shin_R"
+  ],
+  "links_ist_plus_x": true,
+  "blick": "+Z im glTF",
+  "gelenke": {
+   "huefte": 0.814,
+   "knie": 0.407,
+   "hals": 1.406
+  },
+  "knochen_ruhe": {
+   "root": {
+    "kopf": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "ende": [
+     0.0,
+     0.222,
+     -0.0
+    ],
+    "eltern": null
+   },
+   "hips": {
+    "kopf": [
+     -0.0003,
+     0.814,
+     -0.0
+    ],
+    "ende": [
+     -0.0003,
+     0.999,
+     -0.0
+    ],
+    "eltern": "root"
+   },
+   "spine": {
+    "kopf": [
+     -0.0003,
+     0.999,
+     -0.0
+    ],
+    "ende": [
+     -0.0003,
+     1.406,
+     -0.0
+    ],
+    "eltern": "hips"
+   },
+   "head": {
+    "kopf": [
+     -0.0003,
+     1.406,
+     -0.0
+    ],
+    "ende": [
+     -0.0003,
+     1.85,
+     -0.0
+    ],
+    "eltern": "spine"
+   },
+   "arm_L": {
+    "kopf": [
+     0.1473,
+     1.2765,
+     -0.0216
+    ],
+    "ende": [
+     0.2164,
+     1.0629,
+     0.058
+    ],
+    "eltern": "spine"
+   },
+   "forearm_L": {
+    "kopf": [
+     0.2164,
+     1.0629,
+     0.058
+    ],
+    "ende": [
+     0.3796,
+     0.7181,
+     0.1446
+    ],
+    "eltern": "arm_L"
+   },
+   "arm_R": {
+    "kopf": [
+     -0.1331,
+     1.2765,
+     -0.0281
+    ],
+    "ende": [
+     -0.2305,
+     1.0599,
+     0.0647
+    ],
+    "eltern": "spine"
+   },
+   "forearm_R": {
+    "kopf": [
+     -0.2305,
+     1.0599,
+     0.0647
+    ],
+    "ende": [
+     -0.3785,
+     0.7166,
+     0.1424
+    ],
+    "eltern": "arm_R"
+   },
+   "leg_L": {
+    "kopf": [
+     0.2181,
+     0.814,
+     -0.0
+    ],
+    "ende": [
+     0.2181,
+     0.407,
+     -0.0
+    ],
+    "eltern": "hips"
+   },
+   "shin_L": {
+    "kopf": [
+     0.2181,
+     0.407,
+     -0.0
+    ],
+    "ende": [
+     0.2181,
+     0.0,
+     -0.0
+    ],
+    "eltern": "leg_L"
+   },
+   "leg_R": {
+    "kopf": [
+     -0.2186,
+     0.814,
+     -0.0
+    ],
+    "ende": [
+     -0.2186,
+     0.407,
+     -0.0
+    ],
+    "eltern": "hips"
+   },
+   "shin_R": {
+    "kopf": [
+     -0.2186,
+     0.407,
+     -0.0
+    ],
+    "ende": [
+     -0.2186,
+     0.0,
+     -0.0
+    ],
+    "eltern": "leg_R"
+   }
+  },
+  "trefferzonen": [
+   {
+    "knochen": "hips",
+    "zone": "huefte",
+    "a": [
+     -0.0003,
+     0.4979,
+     -0.0
+    ],
+    "b": [
+     -0.0003,
+     0.9687,
+     -0.0
+    ],
+    "radius": 0.1818,
+    "schaden_faktor": 1.0
+   },
+   {
+    "knochen": "spine",
+    "zone": "brust",
+    "a": [
+     -0.0003,
+     1.0393,
+     -0.0
+    ],
+    "b": [
+     -0.0003,
+     1.2948,
+     -0.0
+    ],
+    "radius": 0.1697,
+    "schaden_faktor": 1.0
+   },
+   {
+    "knochen": "head",
+    "zone": "kopf",
+    "a": [
+     -0.0003,
+     1.2743,
+     -0.0
+    ],
+    "b": [
+     -0.0003,
+     1.8041,
+     -0.0
+    ],
+    "radius": 0.1835,
+    "schaden_faktor": 2.5
+   },
+   {
+    "knochen": "arm_L",
+    "zone": "oberarm_l",
+    "a": [
+     0.1408,
+     1.2964,
+     -0.029
+    ],
+    "b": [
+     0.217,
+     1.0612,
+     0.0587
+    ],
+    "radius": 0.0494,
+    "schaden_faktor": 0.6
+   },
+   {
+    "knochen": "forearm_L",
+    "zone": "unterarm_l",
+    "a": [
+     0.2517,
+     0.9884,
+     0.0767
+    ],
+    "b": [
+     0.3661,
+     0.7465,
+     0.1375
+    ],
+    "radius": 0.0569,
+    "schaden_faktor": 0.5
+   },
+   {
+    "knochen": "arm_R",
+    "zone": "oberarm_r",
+    "a": [
+     -0.1219,
+     1.3015,
+     -0.0388
+    ],
+    "b": [
+     -0.2318,
+     1.057,
+     0.066
+    ],
+    "radius": 0.0427,
+    "schaden_faktor": 0.6
+   },
+   {
+    "knochen": "forearm_R",
+    "zone": "unterarm_r",
+    "a": [
+     -0.2553,
+     1.0024,
+     0.0777
+    ],
+    "b": [
+     -0.3673,
+     0.7424,
+     0.1365
+    ],
+    "radius": 0.0565,
+    "schaden_faktor": 0.5
+   },
+   {
+    "knochen": "leg_L",
+    "zone": "oberschenkel_l",
+    "a": [
+     0.2181,
+     0.7443,
+     -0.0
+    ],
+    "b": [
+     0.2181,
+     0.3668,
+     -0.0
+    ],
+    "radius": 0.1001,
+    "schaden_faktor": 0.7
+   },
+   {
+    "knochen": "shin_L",
+    "zone": "unterschenkel_l",
+    "a": [
+     0.2181,
+     0.3495,
+     -0.0
+    ],
+    "b": [
+     0.2181,
+     0.0035,
+     -0.0
+    ],
+    "radius": 0.1121,
+    "schaden_faktor": 0.5
+   },
+   {
+    "knochen": "leg_R",
+    "zone": "oberschenkel_r",
+    "a": [
+     -0.2186,
+     0.7347,
+     -0.0
+    ],
+    "b": [
+     -0.2186,
+     0.3947,
+     -0.0
+    ],
+    "radius": 0.0999,
+    "schaden_faktor": 0.7
+   },
+   {
+    "knochen": "shin_R",
+    "zone": "unterschenkel_r",
+    "a": [
+     -0.2186,
+     0.3345,
+     -0.0
+    ],
+    "b": [
+     -0.2186,
+     0.0033,
+     -0.0
+    ],
+    "radius": 0.1271,
+    "schaden_faktor": 0.5
+   }
+  ],
+  "dreiecke": 39895,
+  "bytes": 1812116,
+  "hinweis": "Trefferzonen sind Kapseln in der Ruhepose im Raum der Figur (glTF, Meter): a und b sind die Enden der Achse, radius der Radius. Im Spiel an den Knochen haengen: Punkt relativ zum Knochenkopf aus knochen_ruhe."
+ }
+]

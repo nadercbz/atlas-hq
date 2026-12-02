@@ -1,0 +1,556 @@
+{
+ "stand": "30.11.2026 15:16",
+ "einheit": "Meter",
+ "achsen": "glTF: Y oben, Lauf zeigt nach -Z, rechts +X. Ursprung in der Mitte der Handflaeche der rechten Hand.",
+ "hinweis": [
+  "Alle Teile und Punkte haengen ohne Drehung und ohne Skalierung direkt unter dem Wurzelknoten mit der Waffen id. Positionen in punkte sind deshalb zugleich lokale Positionen.",
+  "bewegung nennt je Teil die Achse im Raum der Waffe (glTF) und den Weg in Metern oder den Winkel. Das Pistolenmagazin laeuft schraeg entlang des Griffs, deshalb die Achse aus bewegung nehmen statt gerade nach unten.",
+  "Der Ursprung eines Teils liegt auf seiner Achse: laeufe auf der Drehachse (Drehung um Z), abzug an seinem Stift (Drehung um X), verschluss auf der Laufachse.",
+  "Texturen im GLB sind WebP (Erweiterung EXT_texture_webp). Der GLTFLoader von three.js r186 laedt das ohne Zusatz.",
+  "Die AO liegt im roten Kanal der Rauheit und Metall Textur (occlusionTexture), three.js nutzt sie als aoMap.",
+  "Material <id>_haut ist gebacken. Leuchtende Flaechen haben eigene Materialien mit Emission: polar_linse (Fokuslinse), polar_anzeige (Streifen an der Zelle), glut_flamme (Zuendflamme). Die Staerke steht als KHR_materials_emissive_strength im GLB.",
+  "Zusaetzliche Teile ueber den Vertrag hinaus: glut hat zuendflamme, polar hat linse, beide als eigene Objekte zum Pulsen oder Ausblenden.",
+  "Der Punkt huelse fehlt bei glut und polar (kein Auswurf). Bei sturm ist magazin der Munitionskasten. Das Visier von atlas7 ist ein offener Rahmen ohne Glas, damit man hindurchsehen kann."
+ ],
+ "waffen": [
+  {
+   "id": "falke",
+   "name": "Falke",
+   "art": "Pistole",
+   "glb": "falke.glb",
+   "schussart": "einzel",
+   "teile": [
+    "abzug",
+    "koerper",
+    "magazin",
+    "verschluss"
+   ],
+   "masse": 0.2,
+   "nachladen": "magazin",
+   "nachladen_teil": "magazin",
+   "punkte": {
+    "griff_l": [
+     -0.017,
+     -0.028,
+     -0.006
+    ],
+    "huelse": [
+     0.015,
+     0.062,
+     -0.03
+    ],
+    "muendung": [
+     0,
+     0.055,
+     -0.153
+    ],
+    "visier": [
+     0,
+     0.0705,
+     0.041
+    ]
+   },
+   "achsen": {
+    "abzug": [
+     0,
+     0.017,
+     -0.05
+    ],
+    "koerper": [
+     0,
+     0,
+     0
+    ],
+    "magazin": [
+     0,
+     -0.03,
+     0.0054
+    ],
+    "verschluss": [
+     0,
+     0.055,
+     -0.05
+    ]
+   },
+   "abmessung": {
+    "laenge": 0.2,
+    "hoehe": 0.16,
+    "breite": 0.0329
+   },
+   "grenzen": {
+    "min": [
+     -0.0166,
+     -0.087,
+     -0.153
+    ],
+    "max": [
+     0.0163,
+     0.073,
+     0.047
+    ]
+   },
+   "bewegung": {
+    "verschluss": {
+     "art": "schieben",
+     "achse": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "weg": 0.045
+    },
+    "magazin": {
+     "art": "schieben",
+     "achse": [
+      0.0,
+      -0.9781,
+      0.208
+     ],
+     "weg": 0.12
+    },
+    "abzug": {
+     "art": "drehen",
+     "achse": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "winkel_grad": 14
+    }
+   },
+   "akzent": "#cd413b",
+   "materialien": [
+    "falke_haut"
+   ],
+   "dreiecke": 4648,
+   "bytes": 1010800
+  },
+  {
+   "id": "atlas7",
+   "name": "Atlas 7",
+   "art": "Sturmgewehr",
+   "glb": "atlas7.glb",
+   "schussart": "dauer",
+   "teile": [
+    "abzug",
+    "koerper",
+    "magazin",
+    "verschluss"
+   ],
+   "masse": 0.8944,
+   "nachladen": "magazin",
+   "nachladen_teil": "magazin",
+   "punkte": {
+    "griff_l": [
+     0,
+     0.04,
+     -0.3
+    ],
+    "huelse": [
+     0.021,
+     0.072,
+     -0.064
+    ],
+    "muendung": [
+     0,
+     0.07,
+     -0.56
+    ],
+    "visier": [
+     0,
+     0.117,
+     0.025
+    ]
+   },
+   "achsen": {
+    "abzug": [
+     0,
+     0.022,
+     -0.04
+    ],
+    "koerper": [
+     0,
+     0,
+     0
+    ],
+    "magazin": [
+     0,
+     -0.06,
+     -0.089
+    ],
+    "verschluss": [
+     0,
+     0.074,
+     -0.095
+    ]
+   },
+   "abmessung": {
+    "laenge": 0.8944,
+    "hoehe": 0.2828,
+    "breite": 0.0627
+   },
+   "grenzen": {
+    "min": [
+     -0.04,
+     -0.148,
+     -0.56
+    ],
+    "max": [
+     0.0227,
+     0.1348,
+     0.3344
+    ]
+   },
+   "bewegung": {
+    "verschluss": {
+     "art": "schieben",
+     "achse": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "weg": 0.085
+    },
+    "magazin": {
+     "art": "schieben",
+     "achse": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "weg": 0.18
+    },
+    "abzug": {
+     "art": "drehen",
+     "achse": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "winkel_grad": 14
+    }
+   },
+   "akzent": "#61ac68",
+   "materialien": [
+    "atlas7_haut"
+   ],
+   "dreiecke": 8930,
+   "bytes": 1444000
+  },
+  {
+   "id": "sturm",
+   "name": "Sturm",
+   "art": "Minigun",
+   "glb": "sturm.glb",
+   "schussart": "rotation",
+   "teile": [
+    "abzug",
+    "koerper",
+    "laeufe",
+    "magazin"
+   ],
+   "masse": 0.853,
+   "nachladen": "trommel",
+   "nachladen_teil": "magazin",
+   "punkte": {
+    "griff_l": [
+     0,
+     0.216,
+     -0.06
+    ],
+    "huelse": [
+     0.08,
+     0.04,
+     -0.12
+    ],
+    "muendung": [
+     0,
+     0.095,
+     -0.724
+    ],
+    "visier": [
+     0,
+     0.172,
+     0.025
+    ]
+   },
+   "achsen": {
+    "abzug": [
+     0,
+     0.022,
+     -0.042
+    ],
+    "koerper": [
+     0,
+     0,
+     0
+    ],
+    "laeufe": [
+     0,
+     0.095,
+     -0.15
+    ],
+    "magazin": [
+     0,
+     0,
+     -0.155
+    ]
+   },
+   "abmessung": {
+    "laenge": 0.853,
+    "hoehe": 0.4029,
+    "breite": 0.1827
+   },
+   "grenzen": {
+    "min": [
+     -0.0971,
+     -0.173,
+     -0.724
+    ],
+    "max": [
+     0.0856,
+     0.2299,
+     0.129
+    ]
+   },
+   "bewegung": {
+    "laeufe": {
+     "art": "drehen",
+     "achse": [
+      0.0,
+      0.0,
+      -1.0
+     ]
+    },
+    "magazin": {
+     "art": "schieben",
+     "achse": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "weg": 0.22
+    },
+    "abzug": {
+     "art": "drehen",
+     "achse": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "winkel_grad": 14
+    }
+   },
+   "akzent": "#e6bd34",
+   "materialien": [
+    "sturm_haut"
+   ],
+   "dreiecke": 10478,
+   "bytes": 1475664
+  },
+  {
+   "id": "glut",
+   "name": "Glut",
+   "art": "Flammenwerfer",
+   "glb": "glut.glb",
+   "schussart": "flamme",
+   "teile": [
+    "abzug",
+    "koerper",
+    "tank",
+    "zuendflamme"
+   ],
+   "masse": 0.9651,
+   "nachladen": "tank",
+   "nachladen_teil": "tank",
+   "punkte": {
+    "griff_l": [
+     0,
+     0.005,
+     -0.355
+    ],
+    "muendung": [
+     0,
+     0.07,
+     -0.684
+    ],
+    "visier": [
+     0,
+     0.106,
+     0.044
+    ],
+    "zuendung": [
+     0,
+     0.043,
+     -0.696
+    ]
+   },
+   "achsen": {
+    "abzug": [
+     0,
+     0.022,
+     -0.04
+    ],
+    "koerper": [
+     0,
+     0,
+     0
+    ],
+    "tank": [
+     0,
+     0.01,
+     -0.205
+    ],
+    "zuendflamme": [
+     0,
+     0.0425,
+     -0.695
+    ]
+   },
+   "abmessung": {
+    "laenge": 0.9651,
+    "hoehe": 0.1891,
+    "breite": 0.1296
+   },
+   "grenzen": {
+    "min": [
+     -0.063,
+     -0.0796,
+     -0.7231
+    ],
+    "max": [
+     0.0666,
+     0.1095,
+     0.242
+    ]
+   },
+   "bewegung": {
+    "tank": {
+     "art": "schieben",
+     "achse": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "weg": 0.16
+    },
+    "abzug": {
+     "art": "drehen",
+     "achse": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "winkel_grad": 14
+    }
+   },
+   "akzent": "#e47b2b",
+   "materialien": [
+    "glut_haut",
+    "glut_flamme"
+   ],
+   "dreiecke": 8208,
+   "bytes": 1730120
+  },
+  {
+   "id": "polar",
+   "name": "Polar",
+   "art": "Lasergewehr",
+   "glb": "polar.glb",
+   "schussart": "strahl",
+   "teile": [
+    "abzug",
+    "koerper",
+    "linse",
+    "zelle"
+   ],
+   "masse": 0.894,
+   "nachladen": "zelle",
+   "nachladen_teil": "zelle",
+   "punkte": {
+    "griff_l": [
+     0,
+     0.016,
+     -0.33
+    ],
+    "muendung": [
+     0,
+     0.068,
+     -0.612
+    ],
+    "visier": [
+     0,
+     0.124,
+     0.052
+    ]
+   },
+   "achsen": {
+    "abzug": [
+     0,
+     0.022,
+     -0.04
+    ],
+    "koerper": [
+     0,
+     0,
+     0
+    ],
+    "linse": [
+     0,
+     0.068,
+     -0.556
+    ],
+    "zelle": [
+     0,
+     0.005,
+     -0.11
+    ]
+   },
+   "abmessung": {
+    "laenge": 0.894,
+    "hoehe": 0.2236,
+    "breite": 0.085
+   },
+   "grenzen": {
+    "min": [
+     -0.0425,
+     -0.0796,
+     -0.612
+    ],
+    "max": [
+     0.0425,
+     0.144,
+     0.282
+    ]
+   },
+   "bewegung": {
+    "zelle": {
+     "art": "schieben",
+     "achse": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "weg": 0.11
+    },
+    "abzug": {
+     "art": "drehen",
+     "achse": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "winkel_grad": 14
+    }
+   },
+   "akzent": "#34badc",
+   "materialien": [
+    "polar_haut",
+    "polar_linse",
+    "polar_anzeige"
+   ],
+   "dreiecke": 10240,
+   "bytes": 1462840
+  }
+ ]
+}
